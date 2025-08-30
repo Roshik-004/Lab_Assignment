@@ -1,4 +1,4 @@
-#!/bin/bash
+#!/bin/sh
 
 # 1. Sort the contents of "numbers.txt" in ascending order
 # Your command here
@@ -18,9 +18,7 @@ wc -l data.csv
 
 # 5. Find all files containing the word "error" in the "logs" folder
 # Your command here
-cd logs
-grep -rl "error" 
-cd ~/Users
+grep -rl "error" logs/
 # 6. Display the last 10 lines of "app.log"
 # Your command here
 tail -n 10 app.log
@@ -39,7 +37,7 @@ history | tail -n 20
 
 # 10. Show processes sorted by memory usage
 # Your command here
-ps aux --sort -%mem
+ps -eo pid,comm,%mem --sort=-%mem
 
 # 11. Find all directories named "backup" anywhere on the system
 # Your command here
